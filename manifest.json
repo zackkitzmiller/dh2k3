@@ -2,16 +2,18 @@
   "schemaVersion": 1,
   "id": "zrk.dhhkkk",
   "name": "DH²K³",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "author": "zrk",
-  "description": "Verbatim DHH excerpts from world.hey.com/dhh (curated + live sync), with sourced popups and random reminders.",
-  "kinds": ["bar-widget"],
+  "description": "Sourced, verbatim DHH quotes on race, immigration, DEI and privilege, as a bar reminder.",
+  "kinds": [
+    "bar-widget"
+  ],
   "entryPoints": {
     "barWidget": "BarWidget.qml"
   },
   "barWidget": {
     "displayName": "DH²K³",
-    "description": "Periodic DHH quote reminders (local curated list with source links)",
+    "description": "Random reminders of what DHH has written, each linked to its source",
     "category": "Tools",
     "allowMultiple": false,
     "defaultSection": "left",
@@ -22,7 +24,7 @@
       "desktopNotifications": true,
       "popupOnReminder": true,
       "syncEnabled": true,
-      "syncIntervalHours": 12,
+      "syncIntervalHours": 24,
       "notifyOnNewSync": true
     },
     "schema": [
@@ -62,29 +64,29 @@
         "key": "popupOnReminder",
         "type": "boolean",
         "label": "Open popup on reminder",
-        "description": "Anchor the popup card to the bar icon when a reminder fires.",
+        "description": "Open the quote card under the bar label when a reminder fires.",
         "defaultValue": true
       },
       {
         "key": "syncEnabled",
         "type": "boolean",
-        "label": "Sync world.hey.com/dhh",
-        "description": "Periodically scan DHH's public HEY blog for new posts matching race/DEI/privilege keywords and add verbatim paragraphs.",
+        "label": "Check for new posts",
+        "description": "Fetch DHH's public HEY feed and this plugin's reviewed catalog from GitHub. New paragraphs that match the topic keywords are shown marked as not yet reviewed.",
         "defaultValue": true
       },
       {
         "key": "syncIntervalHours",
         "type": "integer",
-        "label": "HEY sync interval (hours)",
+        "label": "Check interval (hours)",
         "min": 1,
         "max": 168,
         "step": 1,
-        "defaultValue": 12
+        "defaultValue": 24
       },
       {
         "key": "notifyOnNewSync",
         "type": "boolean",
-        "label": "Notify when sync finds new excerpts",
+        "label": "Notify when a new post is flagged",
         "defaultValue": true
       }
     ]

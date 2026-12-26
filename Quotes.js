@@ -1,122 +1,109 @@
-// Local + synced quotes: verbatim text only, capped at load time.
+// Catalog parsing for the widget. Everything read here (the bundled file, the
+// synced file, the sync script's output) is treated as untrusted text.
 var MAX_FILE_BYTES = 1024000;
-var MAX_ENTRIES = 2500;
-var MAX_QUOTE_LEN = 4000;
-var MAX_TITLE_LEN = 200;
-var MAX_URL_LEN = 2048;
+var MAX_ENTRIES = 1000;
+var MAX_QUOTE_LEN = 1500;
+var URL_PREFIXES = ["https://world.hey.com/dhh/", "https://x.com/dhh/status/"];
 
 function cleanUrl(url) {
-  if (typeof url !== "string") return "";
-  var u = url.trim();
-  if (u.length > MAX_URL_LEN) return "";
-  if (u.indexOf("https://") !== 0) return "";
-  return u;
+  if (typeof url !== "string" || url.length > 300 || /\s/.test(url)) return "";
+  for (var i = 0; i < URL_PREFIXES.length; i++) {
+    if (url.indexOf(URL_PREFIXES[i]) === 0) return url;
+  }
+  return "";
 }
 
-function quoteKey(entry) {
-  return (entry.url || "") + "\0" + entry.quote;
+function cleanText(value, maxLen) {
+  return typeof value === "string" ? value.replace(/\s+/g, " ").trim().slice(0, maxLen) : "";
 }
 
 function cleanEntry(raw) {
-  if (!raw || typeof raw.quote !== "string") return null;
-  var quote = raw.quote.trim();
-  if (quote.length === 0 || quote.length > MAX_QUOTE_LEN) return null;
+  if (!raw) return null;
+  var quote = cleanText(raw.quote, MAX_QUOTE_LEN + 1);
   var url = cleanUrl(raw.url);
-  if (!url) return null;
-  var postTitle =
-    typeof raw.postTitle === "string"
-      ? raw.postTitle.trim().slice(0, MAX_TITLE_LEN)
-      : typeof raw.source === "string"
-        ? raw.source.trim().slice(0, MAX_TITLE_LEN)
-        : "";
-  var published =
-    typeof raw.published === "string" ? raw.published.trim().slice(0, 12) : "";
-  var kind = typeof raw.kind === "string" ? raw.kind.trim().slice(0, 40) : "blog";
-  var synced = raw.synced === true;
+  if (!quote || quote.length > MAX_QUOTE_LEN || !url) return null;
+  var published = cleanText(raw.published, 10);
   return {
     quote: quote,
-    postTitle: postTitle,
-    published: published,
     url: url,
-    kind: kind,
-    synced: synced
+    postTitle: cleanText(raw.postTitle, 200),
+    published: /^\d{4}-\d{2}-\d{2}$/.test(published) ? published : "",
+    topic: cleanText(raw.topic, 40),
+    unreviewed: raw.unreviewed === true
   };
-}
-
-function mergeLists(base, extra) {
-  var out = base ? base.slice() : [];
-  var seen = {};
-  for (var i = 0; i < out.length; i++) seen[quoteKey(out[i])] = true;
-  if (!extra) return out;
-  for (var j = 0; j < extra.length && out.length < MAX_ENTRIES; j++) {
-    var entry = cleanEntry(extra[j]);
-    if (!entry) continue;
-    var key = quoteKey(entry);
-    if (seen[key]) continue;
-    seen[key] = true;
-    out.push(entry);
-  }
-  return out;
 }
 
 function parseCatalog(text) {
-  if (typeof text !== "string" || text.length === 0 || text.length > MAX_FILE_BYTES)
-    return [];
+  var empty = { reviewedThrough: "", entries: [] };
+  if (typeof text !== "string" || text.length === 0 || text.length > MAX_FILE_BYTES) return empty;
   var data;
   try {
     data = JSON.parse(text);
   } catch (e) {
-    return [];
+    return empty;
   }
-  if (!data || !data.entries || !data.entries.length) return [];
-  return mergeLists([], data.entries);
+  if (!data || !Array.isArray(data.entries)) return empty;
+  var entries = [];
+  var seen = {};
+  for (var i = 0; i < data.entries.length && entries.length < MAX_ENTRIES; i++) {
+    var entry = cleanEntry(data.entries[i]);
+    if (!entry || seen[entry.url + "\n" + entry.quote]) continue;
+    seen[entry.url + "\n" + entry.quote] = true;
+    entries.push(entry);
+  }
+  return { reviewedThrough: cleanText(data.reviewedThrough, 10), entries: entries };
 }
 
-function parseSyncPayload(text) {
-  if (typeof text !== "string" || text.length === 0 || text.length > MAX_FILE_BYTES)
-    return { quotes: [], newCount: 0 };
+// The synced file holds the reviewed catalog plus unreviewed finds, so it wins
+// unless a plugin update shipped a catalog reviewed through a later date.
+function effectiveEntries(bundledText, syncedText) {
+  var bundled = parseCatalog(bundledText);
+  var synced = parseCatalog(syncedText);
+  var useSynced = synced.entries.length > 0 && synced.reviewedThrough >= bundled.reviewedThrough;
+  return useSynced ? synced.entries : bundled.entries;
+}
+
+function pickRandom(entries, current) {
+  if (!entries || entries.length === 0) return null;
+  if (entries.length === 1) return entries[0];
+  var pick;
+  do {
+    pick = entries[Math.floor(Math.random() * entries.length)];
+  } while (current && pick.quote === current.quote);
+  return pick;
+}
+
+// Text bound for a notification: the notification card renders a little
+// markup, so angle brackets are dropped rather than trusted.
+function plain(text, maxLen) {
+  var body = cleanText(String(text || "").replace(/[<>]/g, ""), 100000);
+  return body.length <= maxLen ? body : body.slice(0, maxLen - 1) + "\u2026";
+}
+
+function parseSyncResult(line) {
   var data;
   try {
-    data = JSON.parse(text);
+    data = JSON.parse(line);
   } catch (e) {
-    return { quotes: [], newCount: 0 };
+    return [];
   }
-  var rows = data && data.quotes ? data.quotes : [];
-  var cleaned = mergeLists([], rows);
-  return {
-    quotes: cleaned,
-    newCount: typeof data.newCount === "number" ? data.newCount : cleaned.length
+  if (!data || !Array.isArray(data.newPosts)) return [];
+  var titles = [];
+  for (var i = 0; i < data.newPosts.length && titles.length < 5; i++) {
+    var title = plain(data.newPosts[i], 120);
+    if (title) titles.push(title);
+  }
+  return titles;
+}
+
+// Lets `node tests/quotes.test.js` load this file; QML has no `module`.
+if (typeof module !== "undefined") {
+  module.exports = {
+    cleanEntry: cleanEntry,
+    parseCatalog: parseCatalog,
+    effectiveEntries: effectiveEntries,
+    pickRandom: pickRandom,
+    plain: plain,
+    parseSyncResult: parseSyncResult
   };
-}
-
-function pickRandom(quotes) {
-  if (!quotes || quotes.length === 0) return null;
-  return quotes[Math.floor(Math.random() * quotes.length)];
-}
-
-function parseHnIndex(text) {
-  if (typeof text !== "string" || text.length === 0 || text.length > MAX_FILE_BYTES)
-    return {};
-  var data;
-  try {
-    data = JSON.parse(text);
-  } catch (e) {
-    return {};
-  }
-  var map = {};
-  var rows = data && data.discussions ? data.discussions : [];
-  for (var i = 0; i < rows.length; i++) {
-    var row = rows[i];
-    if (!row || !row.heyUrl || !row.hnUrl) continue;
-    if (map[row.heyUrl]) continue;
-    map[row.heyUrl] = row.hnUrl;
-  }
-  return map;
-}
-
-function notifyBody(quote, maxLen) {
-  if (!quote) return "";
-  var body = quote.replace(/\s+/g, " ").trim();
-  if (body.length <= maxLen) return body;
-  return body.slice(0, maxLen - 1) + "\u2026";
 }
