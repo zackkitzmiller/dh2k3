@@ -10,6 +10,10 @@ Every quote is his own words, verbatim, with a link to where he published it.
 omarchy plugin add https://github.com/zackkitzmiller/dh2k3.git --enable --yes
 ```
 
+Update with `omarchy plugin update zrk.dhhkkk`. If the bar still shows the old
+version afterwards (a card that reads `popup.title` is the tell), run
+`omarchy restart shell`.
+
 ## Use
 
 - **Left click** the `DH²K³` label to open or close the quote card.
