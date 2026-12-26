@@ -1,0 +1,404 @@
+{
+  "discussions": [
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=44841262",
+      "hnTitle": "The Framework Desktop is a beast",
+      "heyUrl": "https://world.hey.com/dhh/the-framework-desktop-is-a-beast-636fb4ff",
+      "published": "2025-08-08",
+      "points": 498,
+      "numComments": 448
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=33260061",
+      "hnTitle": "37signals Leaves the Cloud",
+      "heyUrl": "https://world.hey.com/dhh/why-we-re-leaving-the-cloud-654b47e0",
+      "published": "2022-10-19",
+      "points": 285,
+      "numComments": 90
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=26385317",
+      "hnTitle": "Google suffers from a digital petro curse",
+      "heyUrl": "https://world.hey.com/dhh/google-suffers-from-a-digital-petro-curse-908e919a",
+      "published": "2021-03-08",
+      "points": 271,
+      "numComments": 144
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=30414842",
+      "hnTitle": "I was wrong, we need crypto",
+      "heyUrl": "https://world.hey.com/dhh/i-was-wrong-we-need-crypto-587ccb03",
+      "published": "2022-02-21",
+      "points": 240,
+      "numComments": 321
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=45001434",
+      "hnTitle": "Omarchy Is Out",
+      "heyUrl": "https://world.hey.com/dhh/omarchy-is-out-4666dd31",
+      "published": "2025-08-24",
+      "points": 215,
+      "numComments": 135
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=43489698",
+      "hnTitle": "It's five grand a day to miss our S3 exit",
+      "heyUrl": "https://world.hey.com/dhh/it-s-five-grand-a-day-to-miss-our-s3-exit-b8293563",
+      "published": "2025-03-27",
+      "points": 187,
+      "numComments": 176
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=38884517",
+      "hnTitle": "Apple Rejects the Hey Calendar from Their App Store",
+      "heyUrl": "https://world.hey.com/dhh/apple-rejects-the-hey-calendar-from-their-app-store-4316dc03",
+      "published": "2024-01-05",
+      "points": 147,
+      "numComments": 77
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=37405565",
+      "hnTitle": "Turbo 8 is dropping TypeScript",
+      "heyUrl": "https://world.hey.com/dhh/turbo-8-is-dropping-typescript-70165c01",
+      "published": "2023-09-06",
+      "points": 135,
+      "numComments": 83
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=34878140",
+      "hnTitle": "We stand to save $7M over five years from our cloud exit",
+      "heyUrl": "https://world.hey.com/dhh/we-stand-to-save-7m-over-five-years-from-our-cloud-exit-53996caa",
+      "published": "2023-02-21",
+      "points": 103,
+      "numComments": 18
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=26967835",
+      "hnTitle": "DHH: Let It All Out",
+      "heyUrl": "https://world.hey.com/dhh/let-it-all-out-78485e8e",
+      "published": "2021-04-28",
+      "points": 98,
+      "numComments": 20
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=44847419",
+      "hnTitle": "All-In on Omarchy at 37signals",
+      "heyUrl": "https://world.hey.com/dhh/all-in-on-omarchy-at-37signals-68162450",
+      "published": "2025-08-09",
+      "points": 78,
+      "numComments": 75
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=40828424",
+      "hnTitle": "Open source is neither a community nor a democracy",
+      "heyUrl": "https://world.hey.com/dhh/open-source-is-neither-a-community-nor-a-democracy-606abdab",
+      "published": "2024-06-29",
+      "points": 77,
+      "numComments": 71
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=38866842",
+      "hnTitle": "A Writer's Ruby",
+      "heyUrl": "https://world.hey.com/dhh/a-writer-s-ruby-2050b634",
+      "published": "2024-01-04",
+      "points": 69,
+      "numComments": 70
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=30541345",
+      "hnTitle": "No RailsConf",
+      "heyUrl": "https://world.hey.com/dhh/no-railsconf-faa7935e",
+      "published": "2022-03-03",
+      "points": 68,
+      "numComments": 26
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=35813324",
+      "hnTitle": "Even Amazon can't make sense of serverless or microservices",
+      "heyUrl": "https://world.hey.com/dhh/even-amazon-can-t-make-sense-of-serverless-or-microservices-59625580",
+      "published": "2023-05-04",
+      "points": 63,
+      "numComments": 10
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=41782778",
+      "hnTitle": "Automattic is doing open source dirty",
+      "heyUrl": "https://world.hey.com/dhh/automattic-is-doing-open-source-dirty-b95cf128",
+      "published": "2024-10-08",
+      "points": 55,
+      "numComments": 5
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=38705886",
+      "hnTitle": "37Signals Left the Cloud",
+      "heyUrl": "https://world.hey.com/dhh/the-big-cloud-exit-faq-20274010?trk=feed_main-feed-card_feed-article-content",
+      "published": "2023-12-20",
+      "points": 53,
+      "numComments": 14
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=36444383",
+      "hnTitle": "We Have Left the Cloud",
+      "heyUrl": "https://world.hey.com/dhh/we-have-left-the-cloud-251760fb",
+      "published": "2023-06-23",
+      "points": 52,
+      "numComments": 7
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=41490809",
+      "hnTitle": "Passwords have problems, but passkeys have more",
+      "heyUrl": "https://world.hey.com/dhh/passwords-have-problems-but-passkeys-have-more-95285df9",
+      "published": "2024-09-09",
+      "points": 49,
+      "numComments": 4
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=45369300",
+      "hnTitle": "DHH: Calling someone a \"Nazi\" is a permission slip for violence",
+      "heyUrl": "https://world.hey.com/dhh/calling-someone-a-nazi-is-a-permission-slip-for-violence-4bfbbb82",
+      "published": "2025-09-25",
+      "points": 47,
+      "numComments": 78
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=37424352",
+      "hnTitle": "Open source hooliganism and the TypeScript meltdown",
+      "heyUrl": "https://world.hey.com/dhh/open-source-hooliganism-and-the-typescript-meltdown-a474bfda",
+      "published": "2023-09-07",
+      "points": 47,
+      "numComments": 14
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=27218594",
+      "hnTitle": "After the Storm",
+      "heyUrl": "https://world.hey.com/dhh/after-the-storm-9370f871",
+      "published": "2021-05-20",
+      "points": 44,
+      "numComments": 5
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=33483024",
+      "hnTitle": "Apple fired 4,100 when Steve Jobs returned in 1997",
+      "heyUrl": "https://world.hey.com/dhh/apple-fired-4-100-when-steve-jobs-returned-in-1997-57ed6bc6",
+      "published": "2022-11-05",
+      "points": 43,
+      "numComments": 12
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=36392802",
+      "hnTitle": "You Can't Trust Google",
+      "heyUrl": "https://world.hey.com/dhh/you-can-t-trust-google-f7d64064",
+      "published": "2023-06-19",
+      "points": 43,
+      "numComments": 10
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=41364235",
+      "hnTitle": "Merchants of Complexity",
+      "heyUrl": "https://world.hey.com/dhh/merchants-of-complexity-4851301b",
+      "published": "2024-08-27",
+      "points": 43,
+      "numComments": 5
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=41841573",
+      "hnTitle": "Capture less than you create",
+      "heyUrl": "https://world.hey.com/dhh/capture-less-than-you-create-c30e462e",
+      "published": "2024-10-14",
+      "points": 42,
+      "numComments": 6
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=39510930",
+      "hnTitle": "VSCode + WSL makes Windows awesome for web development",
+      "heyUrl": "https://world.hey.com/dhh/vscode-wsl-makes-windows-awesome-for-web-development-9bc4d528",
+      "published": "2024-02-26",
+      "points": 41,
+      "numComments": 70
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=38041181",
+      "hnTitle": "X celebrates 60% savings from cloud exit",
+      "heyUrl": "https://world.hey.com/dhh/x-celebrates-60-savings-from-cloud-exit-7cc26895",
+      "published": "2023-10-27",
+      "points": 41,
+      "numComments": 18
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=38710927",
+      "hnTitle": "37signals: Five big open source gifts from us",
+      "heyUrl": "https://world.hey.com/dhh/five-big-open-source-gifts-from-us-c1b42c1b",
+      "published": "2023-12-20",
+      "points": 38,
+      "numComments": 4
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=41824670",
+      "hnTitle": "Open source royalty and mad kings",
+      "heyUrl": "https://world.hey.com/dhh/open-source-royalty-and-mad-kings-a8f79d16",
+      "published": "2024-10-13",
+      "points": 38,
+      "numComments": 3
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=26947476",
+      "hnTitle": "Basecamp's new etiquette regarding societal politics at work",
+      "heyUrl": "https://world.hey.com/dhh/basecamp-s-new-etiquette-regarding-societal-politics-at-work-b44bef69",
+      "published": "2021-04-26",
+      "points": 37,
+      "numComments": 3
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=39143113",
+      "hnTitle": "Apple's new extortion regime to keep big app makers",
+      "heyUrl": "https://world.hey.com/dhh/apple-s-new-extortion-regime-to-keep-big-app-makers-d4d03ea9",
+      "published": "2024-01-26",
+      "points": 36,
+      "numComments": 27
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=39610599",
+      "hnTitle": "Apple is in its Ballmer era",
+      "heyUrl": "https://world.hey.com/dhh/apple-is-in-its-ballmer-era-339b0713",
+      "published": "2024-03-05",
+      "points": 33,
+      "numComments": 4
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=38700647",
+      "hnTitle": "The Big Cloud Exit FAQ",
+      "heyUrl": "https://world.hey.com/dhh/the-big-cloud-exit-faq-20274010",
+      "published": "2023-12-19",
+      "points": 31,
+      "numComments": 4
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=40468140",
+      "hnTitle": "Linux as the new developer default at 37signals",
+      "heyUrl": "https://world.hey.com/dhh/linux-as-the-new-developer-default-at-37signals-ef0823b7",
+      "published": "2024-05-24",
+      "points": 31,
+      "numComments": 3
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=41872843",
+      "hnTitle": "Our cloud-exit savings will now top ten million over five years",
+      "heyUrl": "https://world.hey.com/dhh/our-cloud-exit-savings-will-now-top-ten-million-over-five-years-c7d9b5bd",
+      "published": "2024-10-17",
+      "points": 30,
+      "numComments": 3
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=45621805",
+      "hnTitle": "A petabyte worth of Omarchy in a month",
+      "heyUrl": "https://world.hey.com/dhh/a-petabyte-worth-of-omarchy-in-a-month-a1fc538e",
+      "published": "2025-10-17",
+      "points": 29,
+      "numComments": 0
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=39139480",
+      "hnTitle": "Apple's new extortion regime to keep big app makers",
+      "heyUrl": "https://world.hey.com/dhh/apple-s-new-extortion-regime-to-keep-big-app-makers-d4d03ea9",
+      "published": "2024-01-26",
+      "points": 24,
+      "numComments": 8
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=45256868",
+      "hnTitle": "DHH \u2013 As I Remember London",
+      "heyUrl": "https://world.hey.com/dhh/as-i-remember-london-e7d38e64",
+      "published": "2025-09-16",
+      "points": 20,
+      "numComments": 14
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=49776856",
+      "hnTitle": "As I Remember London (By DHH)",
+      "heyUrl": "https://world.hey.com/dhh/as-i-remember-london-e7d38e64",
+      "published": "2026-09-20",
+      "points": 3,
+      "numComments": 0
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=45249788",
+      "hnTitle": "As I Remember London",
+      "heyUrl": "https://world.hey.com/dhh/as-i-remember-london-e7d38e64",
+      "published": "2025-09-15",
+      "points": 3,
+      "numComments": 0
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=48998542",
+      "hnTitle": "Wolves, Sheep, and Gypsies",
+      "heyUrl": "https://world.hey.com/dhh/wolves-sheep-and-gypsies-ba44af6a",
+      "published": "2026-07-21",
+      "points": 6,
+      "numComments": 1
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=42771175",
+      "hnTitle": "DHH: The Fall of Multiculturalism",
+      "heyUrl": "https://world.hey.com/dhh/failed-integration-and-the-fall-of-multiculturalism-77296314",
+      "published": "2025-01-20",
+      "points": 15,
+      "numComments": 5
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=40032180",
+      "hnTitle": "Basecamp's new etiquette regarding societal politics at work",
+      "heyUrl": "https://world.hey.com/dhh/basecamp-s-new-etiquette-regarding-societal-politics-at-work-b44bef69",
+      "published": "2024-04-14",
+      "points": 2,
+      "numComments": 1
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=45478732",
+      "hnTitle": "Pay Yourself First",
+      "heyUrl": "https://world.hey.com/dhh/pay-yourself-first-e86f8147",
+      "published": "2025-10-05",
+      "points": 6,
+      "numComments": 3
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=45472037",
+      "hnTitle": "Pay Yourself First",
+      "heyUrl": "https://world.hey.com/dhh/pay-yourself-first-e86f8147",
+      "published": "2025-10-04",
+      "points": 4,
+      "numComments": 1
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=42073029",
+      "hnTitle": "The Spells Are Spent",
+      "heyUrl": "https://world.hey.com/dhh/the-spells-are-spent-beaa675b",
+      "published": "2024-11-07",
+      "points": 6,
+      "numComments": 2
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=48957326",
+      "hnTitle": "Three sacred cows that must die so Europe can live",
+      "heyUrl": "https://world.hey.com/dhh/three-sacred-cows-that-must-die-so-europe-can-live-1afb203d",
+      "published": "2026-07-18",
+      "points": 7,
+      "numComments": 20
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=48939083",
+      "hnTitle": "Three Sacred Cows",
+      "heyUrl": "https://world.hey.com/dhh/three-sacred-cows-that-must-die-so-europe-can-live-1afb203d",
+      "published": "2026-07-16",
+      "points": 6,
+      "numComments": 3
+    },
+    {
+      "hnUrl": "https://news.ycombinator.com/item?id=48949770",
+      "hnTitle": "DHH Advocates for \"Remigration\"",
+      "heyUrl": "https://world.hey.com/dhh/three-sacred-cows-that-must-die-so-europe-can-live-1afb203d",
+      "published": "2026-07-17",
+      "points": 9,
+      "numComments": 5
+    }
+  ]
+}

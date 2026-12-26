@@ -1,0 +1,12 @@
+{
+  "tooltip": "DH²K³ — verbatim DHH (left: popup, right: another quote)",
+  "popup.title": "Remember",
+  "popup.empty": "No quotes loaded yet. If this persists, run build-quote-catalog.py in the plugin folder.",
+  "popup.citation": "%1 · %2",
+  "popup.open": "Open primary source",
+  "popup.hn": "Hacker News discussion",
+  "popup.another": "Another quote",
+  "popup.sync": "Refresh HEY feed",
+  "notification.title": "DH²K³ reminder",
+  "notification.newPosts": "DH²K³ — new DHH post excerpts"
+}

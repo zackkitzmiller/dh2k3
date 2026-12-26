@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "zrk.dhhkkk",
+  "name": "DH²K³",
+  "version": "1.2.0",
+  "author": "zrk",
+  "description": "Verbatim DHH excerpts from world.hey.com/dhh (curated + live sync), with sourced popups and random reminders.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "DH²K³",
+    "description": "Periodic DHH quote reminders (local curated list with source links)",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "left",
+    "defaults": {
+      "remindersEnabled": true,
+      "minIntervalMinutes": 45,
+      "maxIntervalMinutes": 240,
+      "desktopNotifications": true,
+      "popupOnReminder": true,
+      "syncEnabled": true,
+      "syncIntervalHours": 12,
+      "notifyOnNewSync": true
+    },
+    "schema": [
+      {
+        "key": "remindersEnabled",
+        "type": "boolean",
+        "label": "Random reminders",
+        "description": "Show a quote on a random timer between the min and max intervals.",
+        "defaultValue": true
+      },
+      {
+        "key": "minIntervalMinutes",
+        "type": "integer",
+        "label": "Minimum interval (minutes)",
+        "min": 5,
+        "max": 10080,
+        "step": 5,
+        "defaultValue": 45
+      },
+      {
+        "key": "maxIntervalMinutes",
+        "type": "integer",
+        "label": "Maximum interval (minutes)",
+        "min": 5,
+        "max": 10080,
+        "step": 5,
+        "defaultValue": 240
+      },
+      {
+        "key": "desktopNotifications",
+        "type": "boolean",
+        "label": "Desktop notifications",
+        "description": "Also send an Omarchy notification when a reminder fires.",
+        "defaultValue": true
+      },
+      {
+        "key": "popupOnReminder",
+        "type": "boolean",
+        "label": "Open popup on reminder",
+        "description": "Anchor the popup card to the bar icon when a reminder fires.",
+        "defaultValue": true
+      },
+      {
+        "key": "syncEnabled",
+        "type": "boolean",
+        "label": "Sync world.hey.com/dhh",
+        "description": "Periodically scan DHH's public HEY blog for new posts matching race/DEI/privilege keywords and add verbatim paragraphs.",
+        "defaultValue": true
+      },
+      {
+        "key": "syncIntervalHours",
+        "type": "integer",
+        "label": "HEY sync interval (hours)",
+        "min": 1,
+        "max": 168,
+        "step": 1,
+        "defaultValue": 12
+      },
+      {
+        "key": "notifyOnNewSync",
+        "type": "boolean",
+        "label": "Notify when sync finds new excerpts",
+        "defaultValue": true
+      }
+    ]
+  }
+}
