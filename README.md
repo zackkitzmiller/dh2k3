@@ -7,7 +7,7 @@ Quotes ship in `quotes.json` (built from primary URLs). Runtime sync does **not*
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/zackkitzmiller/omarchy-dhhkkk.git --enable --yes
+omarchy plugin add https://github.com/zackkitzmiller/dh2k3.git --enable --yes
 omarchy bar put zrk.dhhkkk --section left
 ```
 
